@@ -1,0 +1,5 @@
+# loading the data from sklearn
+breast_cancer_dataset = sklearn.datasets.load_breast_cancer()
+
+# loading the data to a data frame
+data_frame = pd.DataFrame(breast_cancer_dataset.data, columns = breast_cancer_dataset.feature_names)
